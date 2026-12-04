@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>PrivacyPlain</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <header>
+
+        <h1>PrivacyPlain</h1>
+
+        <p>Understand Before You Agree.</p>
+
+    </header>
+
+
+    <main>
+
+        <section class="intro">
+
+            <h2>Understand Privacy Policies Easily</h2>
+
+            <p>
+                Paste a privacy policy below and let AI
+                explain it in simple language.
+            </p>
+
+        </section>
+
+
+        <section class="input-section">
+            <div class="upload-section">
+
+    <h3>Upload Privacy Policy PDF</h3>
+
+    <input
+        type="file"
+        id="policyFile"
+        accept=".pdf,application/pdf"
+    >
+
+    <button  type="button"
+        id="uploadBtn"
+        onclick="uploadPDF()"
+    >
+        Upload and Analyze PDF
+    </button>
+      
+
+</div>
+
+            <label for="policyInput">
+                Paste Your Privacy Policy
+            </label>
+
+            <textarea
+                id="policyInput"
+                placeholder="Paste your privacy policy here..."
+            ></textarea>
+
+            <button id="analyzeBtn"
+                    onclick="analyzePolicy()">
+
+                Simplify Privacy Policy
+
+            </button>
+
+            <p id="status"></p>
+
+        </section>
+
+
+        <section class="result-section">
+
+            <h2>Understanding Your Privacy Policy</h2>
+
+            <div id="result">
+
+                Your simplified privacy policy
+                will appear here.
+
+            </div>
+
+        </section>
+
+        <p class="disclaimer">
+            AI-generated explanations may contain errors.
+            Always refer to the original privacy policy
+            before making decisions.
+        </p>
+
+    </main>
+
+
+    <footer>
+
+        <p>PrivacyPlain | Making Digital Privacy Simple</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,269 @@
+```css
+/* ==========================
+   GLOBAL STYLES
+========================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #080505, #1a080c, #100609);
+    color: #f5eeee;
+    min-height: 100vh;
+    line-height: 1.6;
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header {
+    background: linear-gradient(135deg, #380b18, #75152d, #4a0b1c);
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+    border-bottom: 2px solid #a52a4a;
+}
+
+header h1 {
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 15px;
+    color: #f0cbd5;
+}
+
+/* ==========================
+   MAIN CONTENT
+========================== */
+
+main {
+    width: 90%;
+    max-width: 950px;
+    margin: 45px auto;
+}
+
+/* ==========================
+   INTRODUCTION
+========================== */
+
+.intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.intro h2 {
+    font-size: 27px;
+    color: #d98ba1;
+    margin-bottom: 12px;
+}
+
+.intro p {
+    color: #d6c5c9;
+    font-size: 16px;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* ==========================
+   INPUT SECTION
+========================== */
+
+.input-section {
+    background: #f8f3f4;
+    color: #241016;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    border: 1px solid #8b2945;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.input-section:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 30px rgba(117, 21, 45, 0.2);
+}
+
+label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #68152d;
+    font-size: 16px;
+}
+
+/* ==========================
+   TEXTAREA
+========================== */
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 16px;
+    border: 1.5px solid #d5b5bf;
+    border-radius: 9px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #241016;
+    background: #fffafa;
+    resize: vertical;
+    outline: none;
+    transition: border 0.3s, box-shadow 0.3s;
+}
+
+textarea:focus {
+    border-color: #8b1e3f;
+    box-shadow: 0 0 0 3px rgba(139, 30, 63, 0.15);
+}
+
+/* ==========================
+   BUTTON
+========================== */
+
+button {
+    margin-top: 20px;
+    padding: 13px 28px;
+    background: linear-gradient(135deg, #75152f, #a52a4a);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #5a1025, #821b39);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 30, 63, 0.35);
+}
+
+button:active {
+    transform: scale(0.97);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* ==========================
+   RESULTS SECTION
+========================== */
+
+.result-section {
+    background: #f8f3f4;
+    color: #241016;
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    border: 1px solid #8b2945;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+
+.result-section h2 {
+    color: #68152d;
+    font-size: 23px;
+    margin-bottom: 20px;
+    border-bottom: 2px solid #e8cbd3;
+    padding-bottom: 12px;
+}
+
+#result {
+    line-height: 1.9;
+    font-size: 15px;
+    color: #3d2930;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+/* ==========================
+   STATUS MESSAGE
+========================== */
+
+#status {
+    margin-top: 15px;
+    color: #851d3c;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==========================
+   DISCLAIMER
+========================== */
+
+.disclaimer {
+    margin-top: 22px;
+    padding: 14px;
+    background: #eee1e5;
+    border-left: 4px solid #8b1e3f;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #60434c;
+    line-height: 1.6;
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer {
+    text-align: center;
+    padding: 22px;
+    background: #080505;
+    color: #c7a6b0;
+    font-size: 14px;
+    margin-top: 50px;
+    border-top: 1px solid #581326;
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media (max-width: 600px) {
+
+    header {
+        padding: 25px 15px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .intro h2 {
+        font-size: 22px;
+    }
+
+    .input-section,
+    .result-section {
+        padding: 20px;
+    }
+
+    textarea {
+        min-height: 180px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+```

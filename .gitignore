@@ -1,0 +1,17 @@
+@"
+# Environment variables
+backend/.env
+
+# Dependencies
+backend/node_modules/
+
+# Uploaded temporary files
+backend/uploads/*
+
+# Keep uploads folder
+!backend/uploads/.gitkeep
+
+# System files
+.DS_Store
+Thumbs.db
+"@ | Set-Content .gitignore
